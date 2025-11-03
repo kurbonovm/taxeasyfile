@@ -2,6 +2,7 @@ import axios from "axios";
 import { logout } from "./auth";
 
 const BASE_URL = process.env.REACT_APP_API_BASE_URL;
+console.log(BASE_URL)
 
 export const api = axios.create({
   baseURL: BASE_URL,
